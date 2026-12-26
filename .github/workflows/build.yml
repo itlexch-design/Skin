@@ -1,0 +1,16 @@
+name: Build Skin
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile
+        run: >
+          xcrun -sdk iphoneos clang -arch arm64 -miphoneos-version-min=15.0
+          -dynamiclib -fobjc-arc -framework UIKit -framework QuartzCore
+          Tweak.m -o Skin.dylib
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Skin
+          path: Skin.dylib
