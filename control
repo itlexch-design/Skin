@@ -1,9 +1,0 @@
-Package: com.sirasit.narutocombomacro
-Name: Naruto Combo Macro V2
-Version: 2.0.0
-Architecture: iphoneos-arm
-Description: Experimental HUD layout and one-shot combo macro for the NXNative Naruto Storm Connections app.
-Maintainer: ChatGPT
-Author: ChatGPT
-Section: Tweaks
-Depends: mobilesubstrate
