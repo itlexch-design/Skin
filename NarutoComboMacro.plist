@@ -1,7 +1,0 @@
-{
-    Filter = {
-        Bundles = (
-            "org.nxnative.0100fa10190a0000"
-        );
-    };
-}
