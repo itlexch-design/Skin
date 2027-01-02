@@ -1,6 +1,0 @@
-Artifact type: Source project ZIP
-Contains: Objective-C tweak source + Makefile + GitHub Actions build workflow + Thai README
-Compiled dylib included: NO
-On-device tested: NO
-Runtime touch injection verified: NO
-Scope of this revision: startup retry + visible load diagnostic + persistent macro button visibility
